@@ -1,0 +1,32 @@
+import { Meta, Controls, Primary, Canvas } from "@storybook/blocks"
+
+import * as Story from "./Button.stories.ts"
+
+<Meta of={Story} />
+
+# Botão
+
+Este é um componente de botão, usado para disparar ações.
+
+### Primario
+<Canvas of={Story.Primary} />
+### Desabilitado
+<Canvas of={Story.Disabled} />
+### Secundário
+<Canvas of={Story.Secondary} />
+### Secundário desabilitado
+<Canvas of={Story.SecondaryDisabled} />
+### Tema violeta
+<Canvas of={Story.Violet} />
+### Tema violeta secundário
+<Canvas of={Story.VioletSecondary} />
+### Terciário
+<Canvas of={Story.Tertiary} />
+### Terciário desabilitado
+<Canvas of={Story.TertiaryDisabled} />
+### Terciário violeta
+<Canvas of={Story.VioletTertiary} />
+
+## Documentação Interativa
+<Primary />
+<Controls />
